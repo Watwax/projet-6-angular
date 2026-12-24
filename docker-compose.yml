@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    # APP_IMAGE permet de lancer une image déjà construite (CI, ghcr.io)
+    image: ${APP_IMAGE:-olympic-games-starter}
+    ports:
+      - "80:80"
+    restart: unless-stopped
