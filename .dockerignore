@@ -4,6 +4,7 @@ dist
 .angular
 .npm
 coverage
+test-results
 
 # Secrets éventuels (token GitLab)
 .npmrc
