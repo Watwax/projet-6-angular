@@ -1,0 +1,26 @@
+# Dépendances et résultats de build (recréés dans l'image)
+node_modules
+dist
+.angular
+.npm
+coverage
+
+# Secrets éventuels (token GitLab)
+.npmrc
+.env*
+
+# Git, éditeur
+.git
+.gitignore
+.vscode
+.idea
+.editorconfig
+
+# Inutile au build
+Dockerfile
+.dockerignore
+docker-compose.yml
+k8s
+values.tpl.yaml
+README.md
+*.log

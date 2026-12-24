@@ -1,0 +1,7 @@
+services:
+  app:
+    build: .
+    image: olympic-games-starter
+    ports:
+      - "80:80"
+    restart: unless-stopped
